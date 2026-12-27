@@ -1,0 +1,21 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.blockdrag.app'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'com.blockdrag.app'
+        minSdk 24
+        targetSdk 36
+        versionCode 1
+        versionName '1.0'
+    }
+    // 웹 폴더를 그대로 앱에 담습니다. 복사본이 없으므로 web/ 만 고치면 앱에도 반영됩니다.
+    sourceSets { main { assets.srcDirs = ['../../web'] } }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    buildTypes { release { minifyEnabled false } }
+}

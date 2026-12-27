@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#211c4a">
+<title>BlockDrag</title>
+<link rel="icon" href="assets/images/cage_closed.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="bg"></div>
+<main id="app">
+  <section id="title" class="screen menu">
+    <h1><img id="logo" alt="BlockDrag"></h1>
+    <p class="lead">Slide the stacked blocks to fill rows, and bring the firefly box down to the ground.</p>
+    <nav>
+      <button class="big" data-go="levels">Tower</button>
+      <button class="big" data-go="puzzles">Touch Puzzle <small id="pzCount"></small></button>
+      <div class="pair"><button data-go="help">How to play</button><button data-go="options">Sound</button></div>
+    </nav>
+  </section>
+  <section id="levels" class="screen menu" hidden>
+    <header><button class="back" data-go="title">Back</button><h2>Tower levels</h2></header>
+    <div id="levelList"></div>
+  </section>
+  <section id="puzzles" class="screen menu" hidden>
+    <header><button class="back" data-go="title">Back</button><h2>Touch Puzzle</h2></header>
+    <p class="note">Blocks can't be rotated in Touch Puzzle.</p>
+    <div id="puzzleList"></div>
+  </section>
+  <section id="play" class="screen" hidden>
+    <div id="top">
+      <div id="ovBox"><canvas id="overview"></canvas></div>
+      <div id="info">
+        <p id="mission"></p>
+        <dl><div><dt>Score</dt><dd id="score"></dd></div><div><dt>Lines</dt><dd id="lines"></dd></div><div><dt>Best chain</dt><dd id="chain"></dd></div><div><dt>Time</dt><dd id="time"></dd></div></dl>
+        <div class="pair"><button id="menuBtn">Menu</button><button id="retryBtn"></button></div>
+      </div>
+    </div>
+    <div id="boardBox"><canvas id="board"></canvas></div>
+  </section>
+</main>
+<dialog id="dlg"><h2 id="dTitle"></h2><div id="dBody"></div><div id="dBtns"></div></dialog>
+<script src="assets/theme.js"></script>
+<script src="data/rules.js"></script>
+<script src="data/towers.js"></script>
+<script src="data/puzzles.js"></script>
+<script src="src/engine.js"></script>
+<script src="src/resources.js"></script>
+<script src="src/game.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 앱 아이콘 그림. 바꾸려면 이 파일(또는 같은 이름의 png)을 교체 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFD95E" android:pathData="M43,28h22v22h-22z" />
+    <path android:fillColor="#E8804F" android:pathData="M24,54h15v15h15v15h-30z" />
+    <path android:fillColor="#35A79C" android:pathData="M39,54h30v15h-15z M39,54h30v15h-30z" />
+    <path android:fillColor="#B98AE0" android:pathData="M69,54h15v30h-30v-15h15z" />
+    <path android:strokeColor="#211C4A" android:strokeWidth="3" android:pathData="M39,54v15h30v-15 M54,69v15 M43,39h22" />
+</vector>
